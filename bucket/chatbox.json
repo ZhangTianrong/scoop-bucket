@@ -2,7 +2,7 @@
     "description": "Chatbox is a desktop app for GPT-4 / GPT-3.5 (OpenAI API)",
     "homepage": "https://github.com/Bin-Huang/chatbox",
     "license": "GPL-3.0-only",
-    "version": "1.25.0",
+    "version": "1.25.1",
     "checkver": {
         "url": "https://chatboxai.app/help-center/changelog",
         "regex": "<h2>v(?<version>\\d+(\\.\\d+)*(-beta)?)( - [\\d.-]+)?</h2>",
@@ -15,7 +15,7 @@
         }
     },
     "url": "https://chatboxai.app/install_chatbox/win64#/setup.7z",
-    "hash": "cfec9c89b8685c7cc601013f75c8cd59a33fb82ab23ea88792ebae1613400599",
+    "hash": "ee57f196118cef034ee74e385e27baac62171dc457f519464b928f0419f7b4fe",
     "shortcuts": [
         [
             "Chatbox.exe",
